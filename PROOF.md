@@ -1,7 +1,7 @@
 # Strong particle-loss resistance in qubits for every fixed survivor count
 
 **Byline:** Chain.Ren · Independent research  
-**Version:** [proof-v1.0.0](https://github.com/Asakitan/fixed-survivor-qubit-resistance/releases/tag/proof-v1.0.0) · 2026-11-27 (Australia/Sydney). OpenAI Codex contributed to the construction, proof, exposition and example certificates.
+**Version:** [proof-v1.0.1](https://github.com/Asakitan/fixed-survivor-qubit-resistance/releases/tag/proof-v1.0.1) · 2026-11-27 (Australia/Sydney). OpenAI Codex contributed to the construction, proof, exposition and example certificates.
 
 **Theorem.** For every fixed integer $k\ge2$ there exists $N_0(k)$ such that, for *each* $N\ge N_0(k)$, a pure permutation-symmetric $N$-qubit state is genuinely multipartite entangled (GME) on every surviving set of at least $k$ qubits, and fully separable on every surviving set of at most $k-1$ qubits. Thus it is strongly $(N-k)$-resistant in the sense of [Zhang–Han–Shi–Zhang](https://arxiv.org/abs/2505.06567). GME means that the density operator is not a convex combination of pure states each product across some nontrivial bipartition. The construction fixes local dimension two, not a dimension growing with the particle count. Its threshold is existential; the argument does not cover every small $N$ or a prescribed $k$ growing with $N$.
 
